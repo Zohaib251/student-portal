@@ -2,8 +2,8 @@
 
 A responsive, interactive **Education / Student Portal** built with **React**, **Vite**, **React Router v6**, and the **Context API**. Developed for *Assignment No. 3: React-Based Web Application*.
 
-- **GitHub Repository:** https://github.com/Zohaib251/unipulse-student-portal
-- **Live Application (Vercel):** _Pending deployment link_
+- **GitHub Repository:** https://github.com/Zohaib251/student-portal
+- **Live Application (Vercel):** https://student-portal-two-amber.vercel.app
 
 ## Key Features
 
